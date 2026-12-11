@@ -1,17 +1,22 @@
 # SilentWired
 
-A privacy-first, one-to-one messaging project exploring end-to-end encryption, networking, and distributed systems.
+Privacy-first, one-to-one messaging. A personal engineering project exploring secure communication, networking, cryptography and distributed systems.
 
-**Status: experimental; not suitable for sensitive or real-world private communication.** No messaging or cryptographic implementation exists yet.
+**Status: v0 — design and isolated learning experiments. Not suitable for real private communication.**
 
-## Mission
+## Goal
 
-Only the intended, verified endpoints should be able to decrypt private messages. The server should transport ciphertext and never hold users' private messaging keys or plaintext conversations. No master decryption key or plaintext fallback.
+Only verified intended endpoints should be able to decrypt messages. The relay handles ciphertext and necessary routing metadata, never plaintext or private messaging keys. No master key or plaintext fallback.
+
+## Start here
+
+- [Vision](docs/VISION.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Threat model](docs/THREAT_MODEL.md)
+- [First experiment](experiments/README.md)
+- [Security policy](SECURITY.md)
 
 ## Development
 
-Development begins with the `v0` branch: isolated networking and cryptography experiments, documentation, and small incremental implementations. See the [v0 branch](https://github.com/AditHash/silentwired/tree/v0) for the development plan once available.
-
-Production cryptography must use established, reviewed protocols and implementations. A public launch is optional and depends on security review, reliability, privacy and operational readiness. No security guarantees are claimed at this stage.
-
-License and production technology choices are pending.
+Build small, understand the mechanics, test normal and failure cases, and document trade-offs before adding components. The v0 branch is the initial working branch. Production cryptographic implementation and licensing remain undecided.
